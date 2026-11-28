@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/swayamkr03"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:0E7490&height=220&section=header&text=Swayam%20Kumar&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Backend%20%C2%B7%20Data%20%2B%20AI%20%C2%B7%20DevOps&descSize=24&descAlignY=64" width="100%" alt="Swayam Kumar. Backend, Data and AI, DevOps." /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=FBBF24&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+queues%2C+pipelines%2C+deploys.;%3E+churn+model%3A+0.8432+roc-auc.;%3E+git+push+to+kubernetes%2C+hands+off.;%3E+ex-jio+platforms+backend+intern." width="100%" alt="Queues, pipelines, deploys. Churn model: 0.8432 ROC-AUC. Git push to Kubernetes, hands off. Ex-Jio Platforms backend intern." />
+  <a href="https://github.com/swayamkr03"><img src="./header.svg" width="100%" alt="Swayam Kumar. Backend, Data and AI, DevOps." /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=FBBF24&background=050505&center=true&vCenter=true&width=854&height=64&lines=%3E+queues%2C+pipelines%2C+deploys.;%3E+churn+model%3A+0.8432+roc-auc.;%3E+git+push+to+kubernetes%2C+hands+off.;%3E+ex-jio+platforms+backend+intern." width="100%" alt="Queues, pipelines, deploys. Churn model: 0.8432 ROC-AUC. Git push to Kubernetes, hands off. Ex-Jio Platforms backend intern." />
 </p>
 
 <p align="center">
