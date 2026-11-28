@@ -1,187 +1,96 @@
+<a name="top"></a>
+
 <div align="center">
 
-<h1>Swayam Kumar</h1>
+<img src="./terminal.svg" width="840" alt="Terminal session. whoami: Swayam Kumar, software engineer — backend, data & AI, DevOps. systemctl status swayam: active (building) APIs, queues, pipelines, deploys. Motto: if it isn't monitored, it isn't in production.">
 
-**Software Engineer · Automation · Data & AI · DevOps**
+### Hi, I'm Swayam. Treat this profile like a service: everything below is running somewhere.
 
-I build reliable backend systems, data products, and automated cloud-delivery workflows.
-
-![Profile views](https://hits.sh/github.com/swayamkr03.svg?style=flat-square&label=Profile%20views&color=0891b2)
-
-[![Python](https://img.shields.io/badge/Python-163047?style=flat-square&logo=python&logoColor=67E8F9)](#tech-stack)
-[![FastAPI](https://img.shields.io/badge/FastAPI-163047?style=flat-square&logo=fastapi&logoColor=67E8F9)](#tech-stack)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-163047?style=flat-square&logo=postgresql&logoColor=67E8F9)](#tech-stack)
-[![Power BI](https://img.shields.io/badge/Power_BI-163047?style=flat-square&logo=powerbi&logoColor=67E8F9)](#tech-stack)
-[![Docker](https://img.shields.io/badge/Docker-163047?style=flat-square&logo=docker&logoColor=67E8F9)](#tech-stack)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-163047?style=flat-square&logo=kubernetes&logoColor=67E8F9)](#tech-stack)
-
-[Selected work](#selected-work) · [Stack](#tech-stack) · [About](#about-me) · [Experience](#experience) · [Activity](#activity) · [Connect](#connect)
+[`deployments`](#work) · [`stack.yaml`](#stack) · [`git log`](#log) · [`describe`](#about) · [`ping`](#contact)
 
 </div>
 
----
+<a name="work"></a>
 
-## Selected work
+## `$ kubectl get deployments`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [01 / Customer Churn Analytics](https://github.com/swayamkr03/Customer_churn_analysis_dashboard)
-
-**Data, machine learning & business intelligence**
-
-An end-to-end churn analysis and prediction workflow built around 7,043 customer records and 21 attributes.
-
-- Compared classification models and achieved **0.8432 ROC-AUC**
-- Generated customer-level risk scores and retention insights
-- Built PostgreSQL, Power BI, and Streamlit reporting workflows
-
-**Python · Pandas · scikit-learn · PostgreSQL · Power BI · Streamlit**
-
-[**Live dashboard →**](https://customerchurn-dashboard.streamlit.app/) · [**Repository →**](https://github.com/swayamkr03/Customer_churn_analysis_dashboard)
-
-</td>
-<td width="50%" valign="top">
-
-### [02 / DispatchGrid](https://github.com/swayamkr03/DispatchGrid)
-
-**Backend systems · Asynchronous shipment management**
-
-A shipment platform with seller and delivery-partner workflows.
-
-- Assigns partners using ZIP-code coverage and available capacity
-- Moves transactional email to Celery and Redis workers
-- Protects APIs with role-based JWT access and token revocation
-
-**FastAPI · PostgreSQL · Redis · Celery · React · Docker**
-
-[**Explore repository →**](https://github.com/swayamkr03/DispatchGrid)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [03 / DeployFlow](https://github.com/swayamkr03/DeployFlow)
-
-**DevOps · Kubernetes GitOps delivery**
-
-A containerized Flask application delivered through a two-node Kubernetes cluster on AWS EC2.
-
-- Builds and publishes commit-addressable images with GitHub Actions
-- Updates manifests and synchronizes deployments through Argo CD
-- Monitors workloads and nodes with Prometheus and Grafana
-
-**Flask · Docker · Kubernetes · GitHub Actions · Argo CD · Helm · AWS**
-
-[**Explore repository →**](https://github.com/swayamkr03/DeployFlow)
-
-</td>
-<td width="50%" valign="top">
-
-### [04 / RAG Service](https://github.com/swayamkr03/RAG_SERVICE)
-
-**Applied AI · Document retrieval**
-
-Upload PDFs and ask questions grounded in their contents.
-
-- Chunks documents, creates embeddings, and retrieves passages with Qdrant
-- Connects asynchronous ingestion to a FastAPI service and browser interface
-- Preserves source context for more useful generated answers
-
-**Python · FastAPI · Qdrant · OpenAI · LlamaIndex · Inngest**
-
-[**Explore repository →**](https://github.com/swayamkr03/RAG_SERVICE)
-
-</td>
-</tr>
-</table>
+| NAME | WHAT IT DOES | THE PROOF | BUILT WITH | ENDPOINT |
+|---|---|---|---|---|
+| [**churn-analytics**](https://github.com/swayamkr03/Customer_churn_analysis_dashboard) | Predicts which customers are about to leave, and why | **0.8432 ROC-AUC** across 7,043 customers and 21 attributes, with per-customer risk scores | Python · scikit-learn · PostgreSQL · Power BI · Streamlit | [live ↗](https://customerchurn-dashboard.streamlit.app/) |
+| [**dispatchgrid**](https://github.com/swayamkr03/DispatchGrid) | Shipment platform for sellers and delivery partners | Assigns partners by ZIP coverage and capacity; email runs on Celery workers; JWT roles with token revocation | FastAPI · PostgreSQL · Redis · Celery · React · Docker | [code ↗](https://github.com/swayamkr03/DispatchGrid) |
+| [**deployflow**](https://github.com/swayamkr03/DeployFlow) | Push a commit, watch it reach a Kubernetes cluster | GitHub Actions builds commit-addressed images, Argo CD syncs them, Prometheus and Grafana watch the nodes | Kubernetes · Argo CD · Helm · GitHub Actions · AWS EC2 | [code ↗](https://github.com/swayamkr03/DeployFlow) |
+| [**rag-service**](https://github.com/swayamkr03/RAG_SERVICE) | Upload a PDF, ask it questions, get answers with sources | Async ingestion chunks and embeds documents into Qdrant, then retrieves passages to ground each answer | FastAPI · Qdrant · OpenAI · LlamaIndex · Inngest | [live ↗](https://rag-service-1lbq.onrender.com/) |
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><code>$ kubectl get deployments --all-namespaces</code></summary>
 <br>
 
-- [**DevConnector**](https://github.com/swayamkr03/DevConnector) — MERN developer community with profiles, posts, comments, likes, and JWT-protected routes
-- [**BERT Sentiment Analysis**](https://github.com/swayamkr03/bert-sentiment-analysis) — PyTorch and Transformers text classifier with a Streamlit interface
-- [**LeetCode Solutions**](https://github.com/swayamkr03/Leetcode_solutions) — Java, SQL, data structures, and algorithm practice
+| NAME | WHAT IT DOES | BUILT WITH | ENDPOINT |
+|---|---|---|---|
+| [**sprintboard**](https://github.com/swayamkr03/SprintBoard) | Issue tracker with projects, assignments, priorities, and comments | React · ASP.NET Core · EF Core · SQLite | [live ↗](https://sprintboard-web-swayamkr03.onrender.com) |
+| [**devconnector**](https://github.com/swayamkr03/DevConnector) | Developer community with profiles, posts, comments, and likes | MongoDB · Express · React · Redux | [live ↗](https://devconnector-3ctv.onrender.com/) |
+| [**bert-sentiment**](https://github.com/swayamkr03/bert-sentiment-analysis) | Fine-tuned BERT tweet classifier with confidence scores | PyTorch · Transformers · Streamlit | [live ↗](https://bert-sentiment-analysis03.streamlit.app/) |
+| [**fastapi-media**](https://github.com/swayamkr03/FastAPI_media_app) | Media-sharing app with JWT auth and image uploads | FastAPI · async SQLAlchemy · ImageKit | [live ↗](https://fastapi-media-app.onrender.com) |
+| [**sql-ai-agent**](https://github.com/swayamkr03/SQL_AI_Agent) | Ask a database questions in plain English, fully local | Llama 3.2 · Ollama · SQLite | [code ↗](https://github.com/swayamkr03/SQL_AI_Agent) |
+| [**etl-pipeline**](https://github.com/swayamkr03/ETL_Pipeline) | Pulls customer data from REST APIs, validates it, and reports on its quality | Python · Pandas · SQLite | [code ↗](https://github.com/swayamkr03/ETL_Pipeline) |
+| [**leetcode**](https://github.com/swayamkr03/Leetcode_solutions) | Data structures, algorithms, and SQL practice | Java · SQL | [code ↗](https://github.com/swayamkr03/Leetcode_solutions) |
+
+Free-tier endpoints sleep when idle, so give the live ones a few seconds to wake up.
 
 </details>
 
-## Tech stack
+<a name="stack"></a>
 
-| Area | Technologies I work with |
-|---|---|
-| **Languages & automation** | Python · Java · JavaScript · TypeScript · SQL · Bash |
-| **Backend & integration** | FastAPI · Flask · Node.js · Express · Spring Boot · RabbitMQ · Celery |
-| **Data & BI** | PostgreSQL · MongoDB · Redis · Pandas · Power BI · Excel · Streamlit · Plotly |
-| **AI / ML** | scikit-learn · PyTorch · Transformers · RAG · Qdrant · LangChain · LlamaIndex |
-| **Cloud & delivery** | AWS · Docker · Kubernetes · GitHub Actions · Argo CD · Helm · Prometheus · Grafana · Git |
+## `$ cat stack.yaml`
 
-## About me
+```yaml
+languages:   [Python, Java, JavaScript, TypeScript, SQL, Bash]
+backend:     [FastAPI, Flask, Node.js, Express, Spring Boot]
+async:       [RabbitMQ, Celery, Redis]
+data:        [PostgreSQL, MongoDB, Pandas, Power BI, Streamlit, Plotly, Excel]
+ai:          [scikit-learn, PyTorch, Transformers, RAG, Qdrant, LangChain, LlamaIndex]
+delivery:    [Docker, Kubernetes, GitHub Actions, Argo CD, Helm, AWS]
+watching_it: [Prometheus, Grafana]
+```
 
-I am a Computer & Communication Engineering graduate interested in turning operational problems into dependable software. My work spans backend APIs, asynchronous processing, data analysis, machine-learning workflows, and cloud-native delivery.
+<a name="log"></a>
 
-I enjoy building complete systems: from data preparation and business-facing dashboards to authenticated services, background workers, automated deployments, and production monitoring.
+## `$ git log --oneline --author=swayam`
 
-## Experience
+```text
+a3f9c21 (HEAD -> learning) wip: system design, production observability, financial analytics
+7d14e08 (tag: jio-platforms) feat: automate document conversion and cloud storage, thousands of assets a day
+5b02c7a feat: RabbitMQ background services with Redis caching and workflow tracking
+e91d3f4 feat: SLA monitoring, error handling, and structured logs for async pipelines
+1c0ffee init: Computer & Communication Engineering degree
+```
 
-<details open>
-<summary><b>Jio Platforms Limited — Backend Engineering Intern</b></summary>
-<br>
+The middle three commits are from my time as a **Backend Engineering Intern at Jio Platforms**, where I worked on the pipelines that convert, preprocess, and store documents at scale.
 
-- Automated document conversion, preprocessing, and cloud-storage workflows with Node.js and Express, supporting thousands of assets each day
-- Engineered RabbitMQ background services with Redis caching, workflow tracking, SLA monitoring, error handling, and structured logs
-- Improved operational visibility and reliability across asynchronous processing pipelines
+<a name="about"></a>
 
-</details>
+## `$ kubectl describe engineer swayam`
 
-<details>
-<summary><b>Currently learning</b></summary>
-<br>
+I like the unglamorous parts of software: the queue that keeps the API fast, the pipeline that cleans the data before anyone trusts the chart, the deploy that happens without anyone touching a server.
 
-Business and financial analytics · System design · Cloud-native automation · Production observability
+So I build whole systems, end to end. Data goes in raw, gets validated, lands in a database, feeds a model or a dashboard, sits behind an authenticated API, ships through CI, and gets monitored once it's live. Most of the projects above cover at least three of those steps.
 
-</details>
+<a name="contact"></a>
 
-## Activity
+## `$ ping swayam`
 
-My public work spans backend engineering, automation, analytics, applied AI, DevOps, and [Java, SQL, and algorithm practice](https://github.com/swayamkr03/Leetcode_solutions).
+```text
+64 bytes from swayam: icmp_seq=1 ttl=64  # open to projects, questions, and collaboration
+```
 
 <div align="center">
 
-<a href="https://github.com/swayamkr03?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=swayamkr03&show_icons=true&hide_border=true&theme=transparent&title_color=67e8f9&text_color=cbd5e1&icon_color=67e8f9&bg_color=00000000&hide_rank=true">
-    <img alt="GitHub statistics for swayamkr03" height="170" src="https://github-readme-stats.vercel.app/api?username=swayamkr03&show_icons=true&hide_border=true&theme=transparent&title_color=0891b2&text_color=334155&icon_color=0891b2&bg_color=00000000&hide_rank=true">
-  </picture>
-</a>
-<a href="https://github.com/swayamkr03?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=swayamkr03&layout=compact&hide_border=true&theme=transparent&title_color=67e8f9&text_color=cbd5e1&bg_color=00000000">
-    <img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swayamkr03&layout=compact&hide_border=true&theme=transparent&title_color=0891b2&text_color=334155&bg_color=00000000">
-  </picture>
-</a>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swayamkr03/swayamkr03/output/github-snake-dark.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/swayamkr03/swayamkr03/output/github-snake.svg">
-</picture>
-
-</div>
-
-## Connect
-
-Want to explore the code, discuss a project, or collaborate?
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-swayamkr03-163047?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/swayamkr03)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swayam-kumar-970668247)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swayamkumar312@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-0b1220?style=for-the-badge&logo=gmail&logoColor=67E8F9)](mailto:swayamkumar312@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-swayamkr03-0b1220?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/swayamkr03?tab=repositories)
 
-[Back to top ↑](#top)
+![Profile views](https://hits.sh/github.com/swayamkr03.svg?style=flat-square&label=requests%20served&color=0891b2)
+
+[`$ cd ~` ↑](#top)
 
 </div>
