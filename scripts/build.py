@@ -620,7 +620,8 @@ def top_repos(d, a):
         o.append(text(32, y + 9.5, clip(r["name"], 19), 12, INK))
         o.append(blocks(180, y, 20, max(1, round(20 * (r["commits"] / most) ** 0.5)), color))
         o.append(text(384, y + 9.5, r["commits"], 11, MUTED, anchor="end"))
-    total = sum(r["commits"] for r in d["repos"])
+    # leave this repo out: the refresh bot commits here, which would change the card on every run
+    total = sum(r["commits"] for r in d["repos"] if r["name"].lower() != LOGIN.lower())
     o.append(text(32, 258, f"{total} commits on default branches · bar length is square-root scaled", 10, DIM))
     return svg(416, 276, "".join(o), title="Repositories with the most commits", gap=10)
 
