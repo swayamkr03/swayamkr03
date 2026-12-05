@@ -37,7 +37,8 @@
     <br />
     <b>More:</b>
     <a href="https://github.com/swayamkr03/bert-sentiment-analysis">BERT sentiment classifier</a> ·
-    <a href="https://github.com/swayamkr03/SQL_AI_Agent">local SQL agent</a> ·
+    <a href="https://github.com/swayamkr03/SQL_AI_Agent">local SQL agent</a>
+    (also an <a href="https://www.agensi.io/skills/sqlite-query-agent">AI agent skill on Agensi</a>) ·
     <a href="https://github.com/swayamkr03/ETL_Pipeline">ETL pipeline</a> ·
     <a href="https://github.com/swayamkr03/DevConnector">DevConnector</a> ·
     <a href="https://github.com/swayamkr03/FastAPI_media_app">FastAPI media app</a> ·
